@@ -1,2 +1,0 @@
-Overview
-ASP.NET Core v1.0 has many breaking changes and redesign compared to the stable ASP.NET v4.x versions. Web API OData built on top of ASP.NET Core must be aligned with these changes. We originally have two options: straightforward port and redesign. But after investigation, we found the boundary between the two options is not that clear. Probably we will end up with a mixed solution, where a relatively smaller portion is redesign (mostly the parts that interact with ASP.NET Core) and the remaining is straightforward port from our existing code.
